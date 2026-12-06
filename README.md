@@ -1,44 +1,81 @@
 <div align="center">
 
-# sanjana-shah
+<img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=F5C400&text=sanjana%20shah&fontColor=111111&fontSize=48&fontAlignY=50" alt="sanjana shah" />
 
-### your friendly neighbourhood dev
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=111111&center=true&vCenter=true&width=520&lines=software+engineer;professional+lollygagger;will+debug+for+notebooks" alt="software engineer · professional lollygagger · will debug for notebooks" />
 
-*over two decades of experience in tomfoolery, dilly dallying, and lollygagging*
+*building things end to end, from the database to the pixels*
 
-<br>
-
-> A little corner of my web for all the sidequests and ~~sigh~~ main quests.
+<sub>over two decades of experience in tomfoolery, dilly dallying, and lollygagging</sub>
 
 <br>
 
-## some of my work, at least the stuff that can be public
+[Website](https://sanjana-shah.github.io/) · [LinkedIn](https://www.linkedin.com/in/iamsanjanashah/) · [Email](mailto:sanjanashah20211@gmail.com)
 
-| project | what it is |
-| :--- | :--- |
-| **[mausam](https://github.com/sanjana-shah/mausam)** | a weather app that never tracks your location |
-| **[sanjana eye hospital](https://sanjanaeyehospital.com/)** | website for my mom's eye clinic |
-| **[chase the pizza](https://github.com/sanjana-shah/chase-the-pizza)** | got nostalgic about that snake game | `⌁ shipped` |
+</div>
 
 <br>
 
-## my current toolbox
-![TypeScript](https://img.shields.io/badge/TypeScript-1565C0?style=flat-square&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-e23636?style=flat-square&logo=swift&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1565C0?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-e23636?style=flat-square&logo=openjdk&logoColor=white)
-![HTML and CSS](https://img.shields.io/badge/HTML_%2B_CSS-111111?style=flat-square&logo=html5&logoColor=white)
-![React](https://img.shields.io/badge/React-1565C0?style=flat-square&logo=react&logoColor=white)
+## ✨ selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/web_app-E75480?style=for-the-badge" alt="web app" /><br>
+      <h3>📓 <a href="https://paper-room-kappa.vercel.app/">paper room</a></h3>
+      <p>An interactive bookshelf for comparing paper planners, because what am I without my pretty notebooks? Next up: a recommendation chatbot with a RAG pipeline.</p>
+      <sub>Vanilla JS · Vite · Python · FastAPI · PostgreSQL (Neon) · Vercel</sub><br>
+      <sub><a href="https://github.com/sanjana-shah/diary_deck">code</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/iOS_app-00C853?style=for-the-badge&logo=apple&logoColor=white" alt="iOS app" /><br>
+      <h3>⛅ <a href="https://github.com/sanjana-shah/mausam">mausam</a></h3>
+      <p>A weird weather app, privacy-first by design, styled like a terminal screen. Built for my mom and headed to the App Store (submission in progress).</p>
+      <sub>Swift · iOS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/client_site-00897B?style=for-the-badge" alt="client site" /><br>
+      <h3>👁️ <a href="https://sanjanaeyehospital.com/">sanjana eye hospital</a></h3>
+      <p>My favourite project: a website for my mom's clinic, optimized for search engines and for AI answer engines (AEO), so chatbots can crawl it and cite it.</p>
+      <sub>HTML · CSS · JavaScript · SEO · AEO</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/client_site-F59E0B?style=for-the-badge" alt="client site" /><br>
+      <h3>🏗️ <a href="https://novusconstructionsolutions.co.uk/">novus construction solutions</a></h3>
+      <p>Portfolio site for a UK construction company. It's image-heavy and had to run on a tight hosting budget, so I cut the image library from 90 MB to 13 MB with WebP, compression, lazy loading and responsive srcsets. Hosting is bundled with the domain on Hostinger, versus about $10 a month on Netlify.</p>
+      <sub>HTML · CSS · JavaScript · SEO · AEO · Hostinger</sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-## elsewhere, occasionally
+<div align="center">
 
-[GitHub](https://github.com/sanjana-shah)
-[Linkedin](https://www.linkedin.com/in/iamsanjanashah/)
+## 🧰 toolbox
 
+**backend**<br>
+![Python](https://img.shields.io/badge/Python-00897B?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-00897B?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-00897B?style=flat-square&logo=postgresql&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00897B?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-00897B?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-00897B?style=flat-square&logo=springboot&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00897B?style=flat-square&logo=cplusplus&logoColor=white)
+
+**frontend**<br>
+![JavaScript](https://img.shields.io/badge/JavaScript-E75480?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-E75480?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-E75480?style=flat-square&logo=react&logoColor=white)
+![HTML and CSS](https://img.shields.io/badge/HTML_%2B_CSS-E75480?style=flat-square&logo=html5&logoColor=white)
+
+**mobile**<br>
+![Swift](https://img.shields.io/badge/Swift-00C853?style=flat-square&logo=swift&logoColor=white)
+
+<br>
 
 <sub>the rest of the links are still deciding what they want to be when they grow up</sub>
 
-</div>
 </div>
