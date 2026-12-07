@@ -10,7 +10,7 @@
 
 <br>
 
-[Website](https://sanjana-shah.github.io/) | [LinkedIn](https://www.linkedin.com/in/iamsanjanashah/) | [Email](mailto:sanjanashah20211@gmail.com)
+[Website](https://itsjello.github.io/) | [LinkedIn](https://www.linkedin.com/in/esjays/) | [Email](mailto:sanjanashah20211@gmail.com)
 
 </div>
 
